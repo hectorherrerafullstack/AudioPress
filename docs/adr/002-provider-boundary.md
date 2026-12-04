@@ -1,0 +1,2 @@
+# ADR-002 — Proveedores reemplazables y formatos
+Estado: propuesto. Alternativas: acoplar gTTS o imponer MP3 a cada motor; abstraer síntesis y encoding. Decisión: devolver asset con formato real y separar ensamblado MP3. Selección explícita de capacidades; no fallback remoto. Consecuencias: se necesita validación y pruebas de contratos, y spike de licencias/voz antes de elegir motor local. No aprobar proveedor por adelantado.
