@@ -1,0 +1,2 @@
+# ADR-001 — Motor independiente
+Estado: alcance aprobado, diseño de puertos propuesto. Contexto: reutilización en CLI, biblioteca y otros consumidores. Alternativas: script único, motor unido a framework web, biblioteca modular. Decisión: biblioteca modular síncrona, contratos mínimos y adaptadores; MIT del código propio. Consecuencia: puede evolucionar sin framework; los consumidores gestionan persistencia y ejecución concurrente. Se revisa si la medición demuestra necesidad de streaming o si el contrato no cubre casos reales.

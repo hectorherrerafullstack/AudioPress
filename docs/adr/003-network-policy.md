@@ -1,0 +1,2 @@
+# ADR-003 — Descarga separada y segura
+Estado: propuesto. Alternativas: downloader del extractor vs puerto de fetch con política común. Decisión: extracción de HTML ya recuperado, sin red propia; validar conexión efectiva y redirecciones, límites y TLS. Consecuencias: mayor esfuerzo inicial, pero permite pruebas, aislamiento y reutilización. No habilitar endpoint multiusuario si no supera revisión SSRF y egress.
